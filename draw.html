@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>主持人抽牌 · 酒精排球</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./cards.js"></script>
+  <script defer src="./draw.js"></script>
+</head>
+<body class="draw-page">
+  <header class="site-header"><nav class="wrap nav" aria-label="活動導覽"><a class="brand" href="./index.html">酒精排球</a><a href="./index.html">回活動主頁</a></nav></header>
+  <main class="host wrap">
+    <h1>主持人抽牌</h1>
+    <p id="closed-message">遊戲牌將於 2026/12/11 活動當天開放。</p>
+    <section id="draw-controls" aria-label="遊戲牌" hidden>
+      <p id="remaining"></p>
+      <div id="draw-card" class="draw-card"></div>
+      <p id="draw-status" class="sr-only" role="status"></p>
+      <p id="storage-message" role="status" hidden>此瀏覽器目前無法儲存牌庫，重新開啟頁面可能失去抽牌進度。</p>
+      <div class="actions">
+        <button id="draw-button" type="button">抽取遊戲牌</button>
+        <button id="reset-button" class="secondary" type="button">重新洗牌</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
