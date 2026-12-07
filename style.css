@@ -80,9 +80,9 @@ footer { background: var(--deep); color: var(--card); text-align: center; paddin
 #draw-controls { perspective: 1100px; }
 .draw-card { position: relative; transform-style: preserve-3d; }
 .draw-card .game-card { text-align: left; }
-.card-back { display: grid; place-items: center; min-height: 16rem; padding: 1.5rem; border-radius: 1rem; background: var(--deep); border: .6rem double var(--blue); color: var(--card); font-size: 1.75rem; font-weight: 800; letter-spacing: .15em; }
+.card-back { display: grid; place-items: center; aspect-ratio: 1; padding: 1.5rem; border-radius: .65rem; background: var(--deep); border: .6rem double var(--blue); color: var(--card); font-size: 1.75rem; font-weight: 800; letter-spacing: .15em; }
 .flip-front, .flip-back { backface-visibility: hidden; }
-.flip-back { position: absolute; inset: 0; min-height: 0; transform: rotateY(180deg); }
+.flip-back { position: absolute; inset: 0; transform: rotateY(180deg); }
 .actions { display: grid; gap: .55rem; margin-top: 1rem; }
 .actions button { min-height: 3.25rem; border: 1px solid var(--deep); border-radius: .7rem; background: var(--deep); color: var(--card); font-weight: 750; cursor: pointer; }
 .actions button:hover { background: #31434f; }

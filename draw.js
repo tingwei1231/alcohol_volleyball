@@ -56,10 +56,13 @@ function initDraw() {
   }
 
   function cardBack() {
+    const panel = document.createElement('div');
+    panel.className = 'panel';
     const back = document.createElement('div');
     back.className = 'card-back';
     back.textContent = '酒精排球';
-    return back;
+    panel.append(back);
+    return panel;
   }
 
   function render() {
