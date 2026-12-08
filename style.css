@@ -47,7 +47,8 @@ h3 { font-size: 1.125rem; line-height: 1.4; }
 #rules { border-top: 1px solid var(--border); }
 .band { background: #ede9e1; border-block: 1px solid var(--border); }
 .grid { display: grid; gap: clamp(.65rem, 2vw, 1.25rem); }
-.rules, .drinks, .teams, .card-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.drinks, .teams, .card-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.rules { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .panel { background: var(--card); border: 1px solid var(--border); border-radius: 1rem; padding: clamp(.75rem, 2.5vw, 1.5rem); }
 .rules .panel { border-top: 4px solid var(--sage); }
 .panel h3 + p { margin-top: .5rem; }

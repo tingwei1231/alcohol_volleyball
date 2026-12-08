@@ -18,7 +18,7 @@ function initDraw() {
   render();
 
   function freshDeck() {
-    return { pool: GAME_CARDS.map((_, index) => index), last: null };
+    return { pool: GAME_CARDS.map((_, index) => index), last: null, size: total };
   }
 
   function readState() {
@@ -31,14 +31,17 @@ function initDraw() {
     }
     try {
       const saved = JSON.parse(raw);
-      const validIndex = index => Number.isInteger(index) && index >= 0 && index < total;
+      const savedSize = saved?.size ?? 15;
+      const validIndex = index => Number.isInteger(index) && index >= 0 && index < savedSize;
       if (Array.isArray(saved?.pool) &&
+          Number.isInteger(savedSize) && savedSize > 0 && savedSize <= total &&
           saved.pool.every(validIndex) &&
           new Set(saved.pool).size === saved.pool.length &&
           (saved.last === null
-            ? saved.pool.length === total
+            ? saved.pool.length === savedSize
             : validIndex(saved.last) && !saved.pool.includes(saved.last))) {
-        return saved;
+        const newCards = Array.from({ length: total - savedSize }, (_, index) => savedSize + index);
+        return { pool: [...saved.pool, ...newCards], last: saved.last, size: total };
       }
     } catch {
       // 舊資料損毀時從新牌庫開始。

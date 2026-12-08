@@ -9,17 +9,16 @@ const drinks = [
 
 // 替換每組陣列中的單字，即可更新猜拳名單。
 const teams = [
-  ['第一組', ['葉', '姿', '簡']],
-  ['第二組', ['憨', '瑜', '翹']],
-  ['第三組', ['盧', '徐', '倪']],
-  ['第四組', ['娸', '梓', '彤']],
-  ['第五組', ['牛', '婕', '芊']],
-  ['第六組', ['發', '霖', '羅']],
-  ['第七組', ['廷', '方', 'K']],
-  ['第八組', ['蒨', '豪', '瑋']],
-  //------------2100來------------
-   ['第九組', ['薰', '芸', 'B']],
-  ['第十組', ['C', 'D', 'E']],
+  ['第一組', ['葉', '姿', '簡', '憨']],
+  ['第二組', ['瑜', '翹', '彤', '徐']],
+  ['第三組', ['倪', '娸', '梓', '蒨']],
+  ['第四組', ['牛', '婕', '芊', '盧']],
+  ['第五組', ['K', '霖', '廷', '方']],
+  ['第六組', ['羅', '發', '豪', '瑋']],
+];
+const lateTeams = [
+  ['第七組', ['薰', '芸', 'B', 'C']],
+  ['待分組', ['D', 'E']],
 ];
 
 function rating(label, value) {
@@ -38,7 +37,7 @@ for (const [name, color, strength, sweetness, shape] of drinks) {
   document.querySelector('#drink-list').append(item);
 }
 
-for (const [name, members] of teams) {
+function createTeam([name, members]) {
   const item = document.createElement('article');
   item.className = 'panel team';
   const heading = document.createElement('h3');
@@ -50,8 +49,11 @@ for (const [name, members] of teams) {
     list.append(badge);
   }
   item.append(heading, list);
-  document.querySelector('#team-list').append(item);
+  return item;
 }
+
+document.querySelector('#team-list').append(...teams.map(createTeam));
+document.querySelector('#late-team-list').append(...lateTeams.map(createTeam));
 
 if (SHOW_GAME_CARDS) {
   document.querySelector('#card-list').append(...GAME_CARDS.map((_, index) => createCard(index)));
