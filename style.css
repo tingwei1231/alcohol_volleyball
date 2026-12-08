@@ -65,6 +65,8 @@ h3 { font-size: 1.125rem; line-height: 1.4; }
 .drink-art .tall { width: 2.3rem; height: 5rem; }
 .drink-art .wide { width: 3.2rem; height: 4rem; }
 .drink-art i { width: 66%; aspect-ratio: 1; background: var(--card); border-radius: 50%; opacity: .77; }
+.drink-art .mystery i { display: grid; place-items: center; opacity: 1; }
+.drink-art .mystery i::after { content: "?"; color: var(--deep); font-size: 1.1rem; font-style: normal; font-weight: 800; line-height: 1; }
 .team-rules { max-width: 47rem; margin-bottom: 1.4rem; }
 .team-rules ol { padding-inline-start: 1.65rem; }
 .team h3 { color: #6f4843; }

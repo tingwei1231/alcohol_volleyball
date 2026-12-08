@@ -1,10 +1,11 @@
 const drinks = [
-  ['蘋果酒', '#D8B888', 1, 3, 'bottle'],
-  ['柚香茉莉綠茶酒', '#A8B89A', 2, 2, 'bottle tall'],
-  ['檸檬紅茶酒', '#B57C68', 2, 2, 'can'],
-  ['成人舒跑', '#DCE2E6', 2, 2, 'can tall'],
+  ['蘋果酒', '#D8B888', 1, 3, 'bottle tall'],
+  ['柚香茉莉綠茶酒', '#A8B89A', 2, 2, 'bottle'],
+  ['檸檬紅茶酒', '#B57C68', 2, 2, 'bottle'],
+  ['成人舒跑', '#DCE2E6', 2, 2, 'bottle tall'],
   ['梅子綠茶', '#8F9E8B', 3, 1, 'bottle'],
-  ['重口味梅酒', '#8C5E4A', 3, 2, 'bottle wide']
+  ['白葡萄酒', '#e3d4cf', 1, 2, 'bottle wide'],
+  ['隱藏版', '#A99CB8', null, null, 'bottle mystery']
 ];
 
 // 替換每組陣列中的單字，即可更新猜拳名單。
@@ -32,7 +33,7 @@ for (const [name, color, strength, sweetness, shape] of drinks) {
   item.innerHTML = `
     <div class="drink-art" aria-hidden="true"><span class="${shape}"><i></i></span></div>
     <h3></h3>
-    <dl>${rating('酒感', strength)}${rating('甜度', sweetness)}</dl>`;
+    ${strength === null ? '' : `<dl>${rating('酒感', strength)}${rating('甜度', sweetness)}</dl>`}`;
   item.querySelector('h3').textContent = name;
   document.querySelector('#drink-list').append(item);
 }
