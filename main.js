@@ -20,7 +20,7 @@ const teams = [
   ['第六組', ['羅', '發', '豪', '瑋']],
 ];
 const lateTeams = [
-  ['第七組', ['薰', '芸', 'B', 'C', 'D', 'E']],
+  ['第七組', ['薰', '芸']],
 ];
 
 function rating(label, value) {
