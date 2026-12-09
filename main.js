@@ -5,6 +5,8 @@ const drinks = [
   ['成人舒跑', '#DCE2E6', 2, 2, 'bottle tall'],
   ['梅子綠茶', '#8F9E8B', 3, 1, 'bottle'],
   ['白葡萄酒', '#e3d4cf', 1, 2, 'bottle wide'],
+  ['現場特調', '#C4A49E', 2, 1, 'glass'],
+  ['現場特調', '#A8B89A', 1, 2, 'glass'],
   ['隱藏版', '#A99CB8', null, null, 'bottle mystery']
 ];
 
@@ -18,8 +20,7 @@ const teams = [
   ['第六組', ['羅', '發', '豪', '瑋']],
 ];
 const lateTeams = [
-  ['第七組', ['薰', '芸', 'B', 'C']],
-  ['待分組', ['D', 'E']],
+  ['第七組', ['薰', '芸', 'B', 'C', 'D', 'E']],
 ];
 
 function rating(label, value) {
