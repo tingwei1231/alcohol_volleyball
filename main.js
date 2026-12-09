@@ -1,12 +1,12 @@
 const drinks = [
   ['蘋果酒', '#D8B888', 1, 3, 'bottle tall'],
-  ['柚香茉莉綠茶酒', '#A8B89A', 2, 2, 'bottle'],
+  ['葡萄柚茉莉綠特調', '#A8B89A', 2, 2, 'bottle'],
   ['檸檬紅茶酒', '#B57C68', 2, 2, 'bottle'],
-  ['成人舒跑', '#DCE2E6', 2, 2, 'bottle tall'],
-  ['梅子綠茶', '#8F9E8B', 3, 1, 'bottle'],
+  ['舒跑特調', '#DCE2E6', 2, 2, 'bottle tall'],
+  ['梅子綠特調', '#8F9E8B', 3, 1, 'bottle'],
   ['白葡萄酒', '#e3d4cf', 1, 2, 'bottle wide'],
-  ['現場特調', '#C4A49E', 2, 1, 'glass'],
-  ['現場特調', '#A8B89A', 1, 2, 'glass'],
+  ['聽天由命', '#C4A49E', 2, 1, 'glass'],
+  ['不醉不歸', '#A8B89A', 3, 2, 'glass'],
   ['隱藏版', '#A99CB8', null, null, 'bottle mystery']
 ];
 
