@@ -1,6 +1,6 @@
 const drinks = [
   ['蘋果酒', '#D8B888', 1, 3, 'bottle tall'],
-  ['柳橙特調', '#A8B89A', 2, 2, 'bottle'],
+  ['柳橙特調', '#f0e053', 2, 2, 'bottle'],
   ['檸檬紅茶酒', '#B57C68', 2, 2, 'bottle'],
   ['舒跑特調', '#DCE2E6', 2, 2, 'bottle tall'],
   ['梅子綠特調', '#8F9E8B', 3, 1, 'bottle'],
