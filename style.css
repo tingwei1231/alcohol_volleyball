@@ -57,10 +57,10 @@ h3 { font-size: 1.125rem; line-height: 1.4; }
 .metric { color: var(--deep); font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.1; font-weight: 800; margin-bottom: .65rem; font-variant-numeric: tabular-nums; }
 .metric span { font-size: 1rem; }
 .drink h3 { margin-block: .85rem .55rem; }
-.hangover-guide { margin-top: clamp(.65rem, 2vw, 1.25rem); border-top: 4px solid var(--sage); }
-.hangover-guide h3 { color: var(--deep); }
-.hangover-guide ol { margin: .65rem 0 0; padding-inline-start: 1.5rem; }
-.hangover-guide li + li { margin-top: .35rem; }
+:is(.cocktail-recipes, .hangover-guide) { margin-top: clamp(.65rem, 2vw, 1.25rem); border-top: 4px solid var(--sage); }
+:is(.cocktail-recipes, .hangover-guide) h3 { color: var(--deep); }
+:is(.cocktail-recipes, .hangover-guide) ol { margin: .65rem 0 0; padding-inline-start: 1.5rem; }
+:is(.cocktail-recipes, .hangover-guide) li + li { margin-top: .35rem; }
 .drink dl div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 .4rem; }
 .stars { color: #795444; letter-spacing: .08em; white-space: nowrap; }
 .drink-art { height: clamp(7rem, 16vw, 11rem); background: color-mix(in srgb, var(--liquid) 24%, var(--paper)); border-radius: .6rem; display: grid; place-items: center; }
