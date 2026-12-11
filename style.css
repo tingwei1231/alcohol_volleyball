@@ -52,6 +52,8 @@ h3 { font-size: 1.125rem; line-height: 1.4; }
 .panel { background: var(--card); border: 1px solid var(--border); border-radius: 1rem; padding: clamp(.75rem, 2.5vw, 1.5rem); }
 .rules .panel { border-top: 4px solid var(--sage); }
 .panel h3 + p { margin-top: .5rem; }
+.pre-event-list { margin: 1rem 0 0; padding-inline-start: calc(clamp(.75rem, 2.5vw, 1.5rem) + 1.5rem); }
+.pre-event-list li + li { margin-top: .35rem; }
 .metric { color: var(--deep); font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.1; font-weight: 800; margin-bottom: .65rem; font-variant-numeric: tabular-nums; }
 .metric span { font-size: 1rem; }
 .drink h3 { margin-block: .85rem .55rem; }
